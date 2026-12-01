@@ -1,0 +1,18 @@
+{
+  "name": "testing",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+   "keywords": [
+    "test-automation",
+    "unit-tests",
+    "ui-tests",
+    "api-tests",
+    "javascript"
+  ],
+  "author": "Nikusha Bregvadze, githubGmail: moltisantichristopher01@gmail.com gitUsername:RunTimeZeroo",
+  "license": "ISC",
+  "description": "Test automation hometasks: unit tests, UI tests and API tests, each kept in its own branch (unit-tests, ui-tests, api-tests)."
+}
