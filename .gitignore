@@ -7,3 +7,5 @@ reports
 report.html
 reports/
 coverage/
+node_modules
+reports
